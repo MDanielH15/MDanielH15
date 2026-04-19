@@ -102,17 +102,15 @@ My ultimate goal is to build end-to-end ecosystems: bridging the gap from physic
   </a>
 </div>
 
-<br>
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MDanielH15&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDanielH15&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MDanielH15&show_icons=true&theme=radical&hide_border=true&bg_color=00000000" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDanielH15&layout=compact&theme=radical&hide_border=true&bg_color=00000000" width="48%" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MDanielH15&theme=radical&hide_border=true&background=0D1117" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MDanielH15&theme=radical&hide_border=true&background=00000000" width="100%" />
 </div>
 
 <br>
