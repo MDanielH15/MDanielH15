@@ -97,9 +97,8 @@ My ultimate goal is to build end-to-end ecosystems: bridging the gap from physic
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=MDanielH15&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=MDanielH15&show_icons=true&theme=radical&hide_border=true&bg_color=00000000" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDanielH15&layout=compact&theme=radical&hide_border=true&bg_color=00000000" width="48%" />
 </div>
 
 <div align="center">
